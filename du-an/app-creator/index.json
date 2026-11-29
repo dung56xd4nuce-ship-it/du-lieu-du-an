@@ -1,0 +1,64 @@
+{
+ "du_an": "App Creator",
+ "nguon": "Claude Project",
+ "cap_nhat": "2026-11-29T20:52+07:00",
+ "tai_lieu": [
+  {
+   "tieu_de": "Quy trình chuẩn: từ mã nguồn đến link tải APK",
+   "tep": "tai-lieu/quy-trinh-ra-link-apk.md",
+   "goc": "claude/quy-trinh-ra-link-apk.md"
+  }
+ ],
+ "chat": [
+  {
+   "tieu_de": "Trợ lý QLDA (app trợ lý quản lý dự án)",
+   "ngay": "2026-11-29",
+   "tep": "chat/2026-11-29-tro-ly-qlda.md"
+  },
+  {
+   "tieu_de": "App trợ lý công việc (Trợ Lý Cá Nhân)",
+   "ngay": "2026-11-29",
+   "tep": "chat/2026-11-29-app-tro-ly-cong-viec.md"
+  },
+  {
+   "tieu_de": "App luyện nói tiếng Việt (Giọng Vang)",
+   "ngay": "2026-11-29",
+   "tep": "chat/2026-11-29-giong-vang.md"
+  },
+  {
+   "tieu_de": "App luyện giao tiếp tiếng Anh (Luyện nói)",
+   "ngay": "2026-11-29",
+   "tep": "chat/2026-11-29-luyen-noi.md"
+  },
+  {
+   "tieu_de": "App xem file CAD, PDF và 3D (Xem Bản Vẽ)",
+   "ngay": "2026-11-28",
+   "tep": "chat/2026-11-28-xem-ban-ve.md"
+  },
+  {
+   "tieu_de": "App scan tài liệu offline (Quét Tài Liệu)",
+   "ngay": "2026-11-27",
+   "tep": "chat/2026-11-27-quet-tai-lieu.md"
+  },
+  {
+   "tieu_de": "App chat gia đình (Nhà Mình)",
+   "ngay": "2026-11-27",
+   "tep": "chat/2026-11-27-nha-minh.md"
+  },
+  {
+   "tieu_de": "App nghe nhạc nền",
+   "ngay": "2026-11-17",
+   "tep": "chat/2026-11-17-nghe-nhac.md"
+  },
+  {
+   "tieu_de": "Ứng dụng Nhịp Sống",
+   "ngay": "2026-11-14",
+   "tep": "chat/2026-11-14-nhip-song.md"
+  },
+  {
+   "tieu_de": "App chọn kiểu tóc (Thử Tóc AI)",
+   "ngay": "2026-11-14",
+   "tep": "chat/2026-11-14-thu-toc.md"
+  }
+ ]
+}
